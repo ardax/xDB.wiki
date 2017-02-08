@@ -1,4 +1,3 @@
-Welcome to the xDB wiki!
 
 **[[How to Install|How-to-Install-xDB]]**
 
