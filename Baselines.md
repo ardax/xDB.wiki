@@ -1,0 +1,2 @@
+
+Normally baseline refers to some score on an evaluation file that is obtained with a basic approach. Then you try to create a model to outperform that score. However most of the time, you try to outperform the score that was obtained by similar research study on the same evaluation file. It would useful to see the baseline score(s) in the results listing so that you can quickly distinguish which runs outperform the baseline. Note that such scores are not called baseline scores in the literature. However for now in the context of xDB, we call all such scores as baselines.
