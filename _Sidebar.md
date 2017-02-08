@@ -15,6 +15,6 @@
 * [[Account&Admin-related|Account&Admin-related-Features]]
 * [[Task Queue-related|Task Queue-related-Features]]
 
-**[[xDB API|xDB-API]]**
+**[[API Calls|API-Calls]]**
 
 **[[FAQ|FAQ]]**
