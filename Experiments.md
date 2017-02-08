@@ -20,10 +20,10 @@ During evaluation, you may try multiple parameter combinations to find the highe
 
 We assume that as your program runs each time, you consider different input parameters to generate your model and find the best model that scores the highest at the evaluation. In xDB environment, we assume parameters are (key, value) pairs. In other words, each parameter has a name and it may take multiple values. Nevertheless, parameter can also consists of just a name. In that case, xDB assigns NA (Not available) as its value.
 
-**Experiment Results**
+**Experiment Result Types**
 
-With xDB, you can currently store four evaluation result types for each experiment run: precision, recall, fscore and accuracy. Based on your experiment type, your program might generate one or all of them at the same time. 
+Currently, you can store four evaluation result types: precision, recall, fscore and accuracy. Based on your experiment type, your program might be evaluated based on one or more of them at the same time. Note that via Experiment Settings dialog, you can select which result type(s) you want to see in the listing.
 
 **Experiment Token**
 
-When you need to input experiment results via xDB API, token represents your login information. This is needed because API does not support login. When API call is made, instead of providing username and password, you use this token instead. This allows you keep your login information in secure. Anyone who has this token can insert a result into your experiment. Note that sharing this token publicly can cause abusive issues. Nevertheless, it also allows you to share it with trusted parties and let them enter new results into your experiment, which is especially useful when people work in groups on the same experiment.
+When you need to input experiment results via xDB API, token represents your login information. This is needed because API does not support login command. When API call is made, instead of providing username and password, you use this token instead. This allows you keep your login information in secure while making API call. Anyone who has this token can insert a result into your experiment though. Note that sharing this token publicly can cause abusive issues. Nevertheless, it also allows you to share it with trusted parties and let them enter new results into your experiment. This becomes especially useful feature when people work in groups on the same experiment.
