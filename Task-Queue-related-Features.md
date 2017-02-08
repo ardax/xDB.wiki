@@ -1,6 +1,6 @@
 **Show Tasks in the Task Queue**
 
-Use the [[experiment menu|Experiment-Menu]] to get the "Show TaskQueue" option. Clicking on that will list all active and waiting tasks in the queue. Note that as each task is finished, they are removed from the list.
+Use the [[experiment menu|Experiment-Menu]] to get the "Show TaskQueue" option. Clicking on that will list all the active and waiting tasks in the queue. Note that as each task is finished, they are removed from the list.
 
 **Create a New Run in the Task Queue**
 
