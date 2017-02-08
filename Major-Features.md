@@ -1,0 +1,28 @@
+We group the major features into four categories.
+
+* For Managing Experiments
+ * Create a new experiment
+ * Change experiment name
+ * Delete whole experiment
+ * Set which score type (eg. accuracy) to see in the listing
+ * Let other people insert new results by sharing exp. token
+
+* For Navigating & Maintaining Results
+ * Page-by-page navigation
+ * Filter listed runs by selected parameters
+ * Group shared parameters of listed runs and show them together
+ * Hide selected parameters in the results listing
+ * Order results by best score or recency
+ * Delete results
+  * taken on certain evaluation file or all
+  * that have score less than given value
+ * Add baseline(s) to easily distinguish which runs achieve better than them
+
+* Account & Admin-related
+ * Create new user request
+ * Accept or reject new users via admin panel
+ * Change user password
+
+* Miscellaneous
+ * Share results on eval. file with another user
+ * Create tasks and auto-run them
