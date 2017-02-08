@@ -18,10 +18,10 @@ Results listing page shows all given input parameters for each experiment run. N
 
 **Delete results that have score less than given value**
 
-Sometime resulting score of the experiment run might be very low and you may not like to keep them in the database. Such entries create crowded listing and consume space in the database. In order to delete such results quickly, use the menu option under the [[evaluation file menu||evaluation-file-menu]] and then first select the metric such as accuracy and then the threshold score. As you press “Delete” button all experiment runs having lower than given threshold score will be deleted automatically.
+Sometime resulting score of the experiment run might be very low and you may not like to keep them in the database. Such entries create crowded listing and consume space in the database. In order to delete such results quickly, use the menu option under the [[evaluation file menu|evaluation-file-menu]] and then first select the metric such as accuracy and then the threshold score. As you press “Delete” button all experiment runs having lower than given threshold score will be deleted automatically.
 
 **Add baseline(s) to easily distinguish which runs achieve better than them**
 
-For each experiment evaluation file, you can add one or more baseline scores. Under the [[evaluation file menu||evaluation-file-menu]], select "Add a New Baseline" option. Then give an appropriate name to the baseline and enter the score(s). You may choose to enter score for one or more metric types such as accuracy.
+For each experiment evaluation file, you can add one or more baseline scores. Under the [[evaluation file menu|Evaluation-File-Menu]], select "Add a New Baseline" option. Then give an appropriate name to the baseline and enter the score(s). You may choose to enter score for one or more metric types such as accuracy.
 
 **Share results on eval. file with another user**
