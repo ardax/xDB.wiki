@@ -1,13 +1,13 @@
-We group the major features into four categories.
+We group the major features into four categories. Follow the link to see how to use each feature.
 
-* [[Experiments-related|Experiment-related-features]]
+* [[Experiments-related|Experiments-related-features]]
  * Create a new experiment
  * Change experiment name
  * Delete whole experiment
  * Set which score type (eg. accuracy) to see in the listing
  * Let other people insert new results by sharing exp. token
 
-* Results-related
+* [[Results-related|Results-related-features]]
  * Page-by-page navigation
  * Filter listed runs by selected parameters
  * Group shared parameters of listed runs and show them together
@@ -18,11 +18,11 @@ We group the major features into four categories.
   * that have score less than given value
  * Add baseline(s) to easily distinguish which runs achieve better than them
 
-* Account & Admin-related
+* [[Account & Admin-related|Account&Admin-related-features]]
  * Create new user request
  * Accept or reject new users via admin panel
  * Change user password
 
-* Miscellaneous
+* [[Miscellaneous|Miscellaneous-features]]
  * Share results on eval. file with another user
  * Create tasks and auto-run them
