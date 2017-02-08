@@ -4,11 +4,11 @@ API call is made via URL call. Currently there are five API functions as describ
 
 When you start running your program, it first creates a run record in an experiment. Only after making this call, your program is able to successful use the report API calls.
 
-Example URL:
+URL Format:
 
-[XDB-Address]/php/reportEngine.php?cmd=create_new_run&experiment_id=[id]&token=[experiment-token]&params=[list-of-parameters]&dev=[dev-file]&test=[test-file]
+[XDB-WebAddress]/php/reportEngine.php?cmd=create_new_run&experiment_id=[id]&token=[experiment-token]&params=[list-of-parameters]&dev=[dev-file]&test=[test-file]
 
-* **cmd**: to create a new run in the experiment, set its value 'create_new_run'
+* **cmd**: In order to create a new run in the experiment, set its value 'create_new_run'
 * **experiment_id**: Open up experiment settings dialog to get the ID of the experiment
 * **token**: Open up experiment settings dialog to get the token of the experiment
 * **params**: Create a list of parameters separated by semi-colon ';'. A parameter can be a plain string or (name, value) pair written in "name=value" format.
