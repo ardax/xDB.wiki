@@ -4,12 +4,12 @@ Major Features
 
 * Managing Experiments
 
-* * Create a new experiment
+ * Create a new experiment
 
-* * Change experiment name
+ * Change experiment name
 
-* * Delete whole experiment
+ * Delete whole experiment
 
-* * Set which score type (eg. accuracy) to see in the listing
+ * Set which score type (eg. accuracy) to see in the listing
 
-* * Let other people insert new results by sharing exp. token
+ * Let other people insert new results by sharing exp. token
