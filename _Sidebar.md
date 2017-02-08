@@ -1,4 +1,4 @@
-**[[How to Install|How-to-Install]**
+**[[How to Install|How-to-Install]]**
 
 **Concepts**
 
