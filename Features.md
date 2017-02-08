@@ -1,4 +1,4 @@
-We group the major features into four categories. Follow the link to see how to use each feature.
+We group the features into four categories. Follow the links to see how to use each feature.
 
 * [[Experiments-related|Experiments-related-features]]
  * Create a new experiment
