@@ -2,6 +2,10 @@
 
 **Filter listed runs by selected parameters**
 
+When there are many experiment runs to list, you may need to see only the ones that use particular feature. There are two directly ways of doing that. First under the experiment menu, you can select “Fix a Feature” option and then in shown dialog you can select the feature name and its specific value. Note that in xDB, features are mostly (key, value) pairs. 
+
+If you like to fix all active features of a run, you can click “fix” link button in the command column of the results listing. This allows you to list all other runs that share the same parameters with that run. However, keep in mind that most of the time the listing only includes the selected run because no other run may share the same parameters.
+
 **Group shared parameters of listed runs and show them together**
 
 **Hide selected parameters in the results listing**
@@ -10,9 +14,12 @@ Results listing page shows all given input parameters for each experiment run. N
 
 **Order results by best score or recency**
 
-**Delete results**
+**Delete results taken on certain evaluation file or all**
 
-taken on certain evaluation file or all
-that have score less than given value
+**Delete results that have score less than given value**
+
+Sometime resulting score of the experiment run might be very low and you may not like to keep them in the database. Such entries create crowded listing and consume space in the database. In order to delete such results quickly, use the menu option under the evaluation file menu and then first select the metric such as accuracy and then the threshold score. As you press “Delete” button all experiment runs having lower than given threshold score will be deleted automatically.
 
 **Add baseline(s) to easily distinguish which runs achieve better than them**
+
+For each experiment evaluation file, you can add one or more baseline scores. Under the evaluation file menu, select "Add a New Baseline" option. Then give an appropriate name to the baseline and enter the score(s). You may choose to enter score for one or more metric types such as accuracy.
