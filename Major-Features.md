@@ -25,5 +25,7 @@ We group the major features into four categories. Follow the link to see how to 
  * Change user password
 
 * [[Task Queue-related|Task Queue-related-features]]
-
- * Create tasks and auto-run them
+ * Show Tasks in the Task Queue
+ * Create a New Run in the Task Queue
+ * Create a New Run Similar to Existing Run
+ * Manage Features
