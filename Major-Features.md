@@ -17,12 +17,13 @@ We group the major features into four categories. Follow the link to see how to 
   * taken on certain evaluation file or all
   * that have score less than given value
  * Add baseline(s) to easily distinguish which runs achieve better than them
+ * Share results on eval. file with another user
 
 * [[Account & Admin-related|Account&Admin-related-features]]
  * Create new user request
  * Accept or reject new users via admin panel
  * Change user password
 
-* [[Miscellaneous|Miscellaneous-features]]
- * Share results on eval. file with another user
+* [[Task Queue-related|Task Queue-related-features]]
+
  * Create tasks and auto-run them
