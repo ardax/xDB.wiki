@@ -1,6 +1,6 @@
 We group the major features into four categories.
 
-* [[Experiments-related|Experiment-related-features]
+* [[Experiments-related|Experiment-related-features]]
  * Create a new experiment
  * Change experiment name
  * Delete whole experiment
