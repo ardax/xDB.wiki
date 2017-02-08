@@ -5,7 +5,6 @@ Major Features
 * Managing Experiments
 
 ** Create a new experiment
-
 ** Change experiment name
 
 ** Delete whole experiment
