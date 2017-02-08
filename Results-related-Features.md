@@ -23,3 +23,5 @@ Sometime resulting score of the experiment run might be very low and you may not
 **Add baseline(s) to easily distinguish which runs achieve better than them**
 
 For each experiment evaluation file, you can add one or more baseline scores. Under the evaluation file menu, select "Add a New Baseline" option. Then give an appropriate name to the baseline and enter the score(s). You may choose to enter score for one or more metric types such as accuracy.
+
+**Share results on eval. file with another user**
