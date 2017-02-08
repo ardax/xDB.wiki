@@ -15,6 +15,7 @@ URL Format:
 * **dev**: Enter the name of the development file for this run
 * **test**: Enter the name of the test file for this run (optional)
 
+When successful, returned response is the unique ID of that newly created run. By using this ID, you will be able to use the next three API calls.
 
 **Report Starting to Run**
 
