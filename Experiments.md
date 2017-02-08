@@ -22,7 +22,7 @@ We assume that as your program runs each time, you consider different input para
 
 **Result Types**
 
-Currently, you can store four evaluation result types: precision, recall, fscore and accuracy. Based on your experiment type, your program might be evaluated based on one or more of them at the same time. Note that via Experiment Settings dialog, you can select which result type(s) you want to see in the listing.
+Currently, you can store four evaluation result types: precision, recall, fscore and accuracy. Based on the type of task you are working on, your program might be evaluated based on one or more of them at the same time. Your program can report these results via xDB API and they are stored into the database. When time comes to seeing the results, you can select which result type(s) you want to see in the listing via Experiment Settings dialog. Note also that loss value can also be stored but not shown in the results listing.
 
 **Experiment Token**
 
