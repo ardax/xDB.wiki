@@ -1,3 +1,3 @@
 * [[Major Features|Major-Features]]
-  * [[Experiment-related|Experiment-related-Features]]
+  * [[Experiments-related|Experiments-related-Features]]
   * [[Results-related|Results-related-Features]]
