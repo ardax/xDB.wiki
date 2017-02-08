@@ -10,18 +10,28 @@ _URL Format:_
 
 Here is the description of each parameter in this call:
 
-* **cmd**: In order to create a new run in the experiment, set its value 'create_new_run'
+* **cmd**: Set its value 'create_new_run'
 * **experiment_id**: Open up experiment settings dialog to get the ID of the experiment
 * **token**: Open up experiment settings dialog to get the token of the experiment
 * **params**: Create a list of parameters separated by semi-colon ';'. A parameter can be a plain string or (name, value) pair written in "name=value" format.
-* **dev**: Enter the name of the development file for this run
-* **test**: Enter the name of the test file for this run (optional)
+* **dev**: Set the name of the development file for this run
+* **test**: Set the name of the test file for this run _(optional)_
 
 When successful, returned response is the unique ID of that newly created run. By using this ID, you will be able to use the next three API calls.
 
 ### Report Starting to Run
 
 Before starting to report, make this call in order to report the time of start.
+
+_URL Format:_
+
+`[XDB-WebAddress]/php/reportEngine.php?cmd=report_run_start&experiment_id=[id]&token=[experiment-token]&run_id=[id]`
+
+Here is the description of each parameter in this call:
+
+* **cmd**: Set its value 'report_run_start'
+* **run_id**: Set the ID of the current run
+* **token**: Set the token of current experiment
 
 ### Report Iteration Result
 
@@ -33,20 +43,42 @@ _URL Format:_
 
 Here is the description of each parameter in this call:
 
+* **cmd**: Set 'report_iteration_result'
 * **run_id**: Set the ID of the current run.
 * **token**: Set the token of the current experiment
 * **is_test**: If reported result is for test file, set it to '1'; otherwise '0'
 * **is_best**: 
 * **epoch**: Set the numeric index of the epoch
-* **fscore**: Set evaluation score in fscore metric (optional)
-* **precision**: Set evaluation score in precision metric (optional)
-* **recall**: Set evaluation score in recall metric (optional)
-* **accuracy**: Set evaluation score in accuracy metric (optional)
-* **loss**: Set loss value (optional)
+* **fscore**: Set evaluation score in fscore metric _(optional)_
+* **precision**: Set evaluation score in precision metric _(optional)_
+* **recall**: Set evaluation score in recall metric _(optional)_
+* **accuracy**: Set evaluation score in accuracy metric _(optional)_
+* **loss**: Set loss value _(optional)_
 
 ### Report Finished Running
 
 When your program finishes iterating, make this call in order to report the finish time. This call also removes the originated task from the task queue, if there is any.
 
+_URL Format:_
+
+`[XDB-WebAddress]/php/reportEngine.php?cmd=report_run_finish&experiment_id=[id]&token=[experiment-token]&run_id=[id]`
+
+Here is the description of each parameter in this call:
+
+* **cmd**: Set its value 'report_run_finish'
+* **run_id**: Set the ID of the current run
+* **token**: Set the token of current experiment
+
 ### Get Next Task in the Queue
 
+If you have a special program that looks for a new task in the task queue of xDB and automatically start your program with selected parameters given in that that, you can get that next task by calling this API function.
+
+_URL Format:_
+
+`[XDB-WebAddress]/php/reportEngine.php?cmd=get_new_task&experiment_id=[id]&token=[experiment-token]`
+
+Here is the description of each parameter in this call:
+
+* **cmd**: Set its value 'get_new_task'
+* **token**: Set the token of the current experiment
+* **experiment_id**: Set the ID of the current experiment
