@@ -1,3 +1,3 @@
 * [[Major Features|Major-Features]]
-  * [[Maintaining Experiments|Maintaining-Experiments]]
-  * [[Navigating&Maintaining Results|]]
+  * [[Experiment-related|Experiment-related-Features]]
+  * [[Results-related|Results-related-Features]]
