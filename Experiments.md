@@ -2,7 +2,7 @@ xDB is a GUI-powered database to keep the results of experiments. Hence, in orde
 
 **Experiment**
 
-If you are developing a tool like named entity recognizer or sentiment analyzer, you need to evaluate how accurately your tool works. This can be a research study or a product for deployment. This evaluation process can be seen as an experiment and all results can be saved under created one experiment in xDB.
+If you are developing a tool like named entity recognizer or sentiment analyzer, you need to evaluate how accurately your tool works. This evaluation process can be seen as an experiment and all results can be saved under created one experiment in xDB.
 
 **Evaluation Evaluation Files**
 
