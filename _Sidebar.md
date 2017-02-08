@@ -8,7 +8,7 @@
 * [[Task Queue|Task-Queue]]
 * [[Baselines|Baselines]]
 
-**[[Major Features|Major-Features]]**
+**[[Features|Features]]**
 
 * [[Experiments-related|Experiments-related-Features]]
 * [[Results-related|Results-related-Features]]
