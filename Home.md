@@ -1,6 +1,6 @@
 Welcome to the xDB wiki!
 
-Major Features
+**Major Features**
 
 * Managing Experiments
 
