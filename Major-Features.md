@@ -1,13 +1,13 @@
 We group the major features into four categories.
 
-* Managing Experiments
+* Experiments-related
  * Create a new experiment
  * Change experiment name
  * Delete whole experiment
  * Set which score type (eg. accuracy) to see in the listing
  * Let other people insert new results by sharing exp. token
 
-* Navigating & Maintaining Results
+* Results-related
  * Page-by-page navigation
  * Filter listed runs by selected parameters
  * Group shared parameters of listed runs and show them together
