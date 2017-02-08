@@ -1,11 +1,14 @@
+xDB is a GUI-powered database to keep the results of experiments. Hence, in order to understand xDB, it is important understand the concept of experiment in the context of xDB. Following descriptions explain that along with related concepts.
 
 **Experiment**
 
-If you have a task like named entity recognition or sentiment analysis, each of such different class of tasks can be created as an experiment in the xDB.
+If you are developing a tool like named entity recognizer or sentiment analyzer, you need to evaluate how accurately your tool works. This can be a research study or a product for deployment. This evaluation process can be seen as an experiment and all results can be saved under created one experiment in xDB.
 
 **Evaluation Evaluation Files**
 
-xDB assumes that you have an evaluation file to test your solution (eg. model) on an evaluation file and get the result of that evaluation. There can be two types of evaluation file: development and test. You are expected to improve your model on development set, as its name suggests and then apply the best model on the test set to get the final evaluation score. For each experiment, you can use multiple development files. When you want to use a test file, use it in pair with development file.
+xDB assumes that you have an evaluation file to test how well your program works. In a regular research setup, there are two such files, namely development and test files. However xDB does not require you to have a test file. The reason for two evaluation file is that you are expected to improve your model on development set and then apply the best model on the test set to get the final evaluation score. This allows you do blind review of your system.
+
+In the context of xDB, you can use multiple development files in a single experiment. Then you can browse the results for each file separately. When you want to use a test file, use it in pair with development file.
 
 **Experiment Run**
 
