@@ -17,6 +17,6 @@
 
 **[[API Calls|API-Calls]]**
 
-**[[What is Next?|What-is-Next%3F]]**
+**[[What is Next?|What-is-Next?]]**
 
 **[[FAQ|FAQ]]**
