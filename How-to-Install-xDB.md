@@ -12,3 +12,5 @@
 
 7. Now you need to set the admin account. Enter the address of newly setup xDB into your web browser. If everything is ok so far, then it requests you to enter a password for admin account. Enter the same password twice. This will create an admin account in the xDB so that you can create user accounts.
 
+
+Optionally, you may set the database name of XDB. By default, it is 'XDB' as defined in 'php/utils.php' 
