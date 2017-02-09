@@ -1,4 +1,4 @@
-Frequently Asked Questions
+## Frequently Asked Questions
 
 **Why do we have Token for an experiment?**
 
