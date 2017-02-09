@@ -1,3 +1,25 @@
 **Current Status**
 
 xDB is currently at version 0.9.
+
+**First Milestone: v1**
+
+We will debug the current feature set and make sure that it runs on most of the platforms. There can be issues with different browsers, evaluation score plotting and what not. At this stage, we like you to help us by trying xDB in your environment and report any anomaly.
+
+**Second Milestone: v1.3**
+
+This will include major features that people like to see in the xDB platform. Here are couple of things we have in mind:
+
+* Dump and Restore the xDB database into a file for backup purposes
+* Handle Multiple test file results per development file
+
+**Third Milestone: v1.9**
+
+This will be more major update and it will include at least following new features
+
+* Results in Table and create that table in latex format
+* Support for saving results in a cross validation setting
+
+**Forth Milestone: v2**
+
+It will mostly involve the stabilization of the newly added features in v1.9.
