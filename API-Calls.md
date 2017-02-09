@@ -47,7 +47,7 @@ Here is the description of each parameter in this call:
 * **run_id**: Set the ID of the current run.
 * **token**: Set the token of the current experiment
 * **is_test**: If reported result is for test file, set it to '1'; otherwise '0'
-* **is_best**: 
+* **is_best**: It is up to your program to decide whether reported epoch has the best development or test score. If it is the best, then set it to '1'; otherwise '0' 
 * **epoch**: Set the numeric index of the epoch
 * **fscore**: Set evaluation score in fscore metric _(optional)_
 * **precision**: Set evaluation score in precision metric _(optional)_
