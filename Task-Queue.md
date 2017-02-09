@@ -1,3 +1,4 @@
+xDB platform allows you to create a task and keep the record of desired experiment run with selected parameters. This allows you run those experiments in sequence whenever you need. Following diagram depicts this cycle.
+
 <center>![](https://github.com/ardax/xDB/blob/master/doc/imgs/TaskQueue.png)</center>
 
-xDB platform allows you to create a task for getting a new run in an experiment so that you can run them on your computer in sequence. In o
