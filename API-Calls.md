@@ -6,7 +6,7 @@ When you start running your program, it first creates a run record in an experim
 
 _URL Format:_
 
-`[XDB-WebAddress]/php/reportEngine.php?cmd=create_new_run&experiment_id=[id]&token=[experiment-token]&params=[list-of-parameters]&dev=[dev-file]&test=[test-file]`
+`[XDB-WebAddress]/php/xdbEngine.php?cmd=create_new_run&experiment_id=[id]&token=[experiment-token]&params=[list-of-parameters]&dev=[dev-file]&test=[test-file]`
 
 Here is the description of each parameter in this call:
 
@@ -25,7 +25,7 @@ Before starting to report, make this call in order to report the time of start.
 
 _URL Format:_
 
-`[XDB-WebAddress]/php/reportEngine.php?cmd=report_run_start&experiment_id=[id]&token=[experiment-token]&run_id=[id]`
+`[XDB-WebAddress]/php/xdbEngine.php?cmd=report_run_start&experiment_id=[id]&token=[experiment-token]&run_id=[id]`
 
 Here is the description of each parameter in this call:
 
@@ -39,7 +39,7 @@ Generally machine learning programs run multiple iterations over the whole train
 
 _URL Format:_
 
-`[XDB-WebAddress]/php/reportEngine.php?cmd=report_iteration_result&run_id=[id]&experiment_id=[id]&token=[experiment-token]&is_test=[0/1]&is_best=[0/1]&epoch=[number]&fscore=[value]&precision=[value]&recall=[value]&accuracy=[value]&loss=[value]`
+`[XDB-WebAddress]/php/xdbEngine.php?cmd=report_iteration_result&run_id=[id]&experiment_id=[id]&token=[experiment-token]&is_test=[0/1]&is_best=[0/1]&epoch=[number]&fscore=[value]&precision=[value]&recall=[value]&accuracy=[value]&loss=[value]`
 
 Here is the description of each parameter in this call:
 
@@ -61,7 +61,7 @@ When your program finishes iterating, make this call in order to report the fini
 
 _URL Format:_
 
-`[XDB-WebAddress]/php/reportEngine.php?cmd=report_run_finish&experiment_id=[id]&token=[experiment-token]&run_id=[id]`
+`[XDB-WebAddress]/php/xdbEngine.php?cmd=report_run_finish&experiment_id=[id]&token=[experiment-token]&run_id=[id]`
 
 Here is the description of each parameter in this call:
 
@@ -75,7 +75,7 @@ If you have a special program that looks for a new task in the task queue of xDB
 
 _URL Format:_
 
-`[XDB-WebAddress]/php/reportEngine.php?cmd=get_new_task&experiment_id=[id]&token=[experiment-token]`
+`[XDB-WebAddress]/php/xdbEngine.php?cmd=get_new_task&experiment_id=[id]&token=[experiment-token]`
 
 Here is the description of each parameter in this call:
 
