@@ -10,6 +10,7 @@ We will debug the current feature set and make sure that it runs on most of the 
 
 This will include major features that people like to see in the xDB platform. Here are couple of things we have in mind:
 
+* Hide results by archive function (similar to the one in GMail)
 * Dump and Restore the xDB database into a file for backup purposes
 * Handle Multiple test file results per development file
 
