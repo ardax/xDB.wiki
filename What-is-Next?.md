@@ -13,6 +13,7 @@ This will include major features that people like to see in the xDB platform. He
 * Hide results by archive function (similar to the one in GMail)
 * Easy dump and restore the experiment results for backup purposes
 * Handle multiple test files results per development file
+* Reset user password from admin panel
 
 **Third Milestone: v1.9**
 
