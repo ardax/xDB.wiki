@@ -14,6 +14,7 @@ This will include major features that people like to see in the xDB platform. He
 * Easy dump and restore the experiment results for backup purposes
 * Handle multiple test files results per development file
 * Reset user password from admin panel
+* Show result graph of multiple runs together for better comparison
 
 **Third Milestone: v1.9**
 
