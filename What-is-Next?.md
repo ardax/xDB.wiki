@@ -25,6 +25,7 @@ This will be more major update and it will include at least following new featur
 * Results in Table and create that table in latex format
 * Support for saving results in a cross validation setting
 * Auto-update check at the background and show new results in popup window
+* Views: filtered results can be saved as a view in order to reach them quickly
 
 **Forth Milestone: v2**
 
