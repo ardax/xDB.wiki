@@ -10,7 +10,7 @@ xDB assumes that you have an evaluation file to test how well your program works
 
 In the context of xDB, you can use multiple development files in a single experiment. Then you can browse the results for each file separately. Use the [[evaluation file menu|Evaluation-file-Menu]] to switch between evaluation files under selected experiment. When you want to use a test file, use it in pair with development file. As your program runs and reports the results via xDB API, it checks which development and test file is used for the evaluation. If it is not seen before, then it adds them into the experiment automatically. However note that xDB does not show the results on the test file directly. Only results on the development set is shown in the results listing. In order to see the result on the test set, you need to click on the score of a run which opens up a dialog window showing the test score. 
 
-Check [[xDB API|xDB-API]] for more information about how to declare dev and test files.
+Check [[xDB API|API-call]] for more information about how to declare dev and test files.
 
 **Experiment Run**
 
