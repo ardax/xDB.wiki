@@ -15,6 +15,7 @@ This will include major features that people like to see in the xDB platform. He
 * Handle multiple test files results per development file
 * Reset user password from admin panel
 * Show result graph of multiple runs together for better comparison
+* When focused on a parameter in results listing, show the best score with that in a tooltip
 
 **Third Milestone: v1.9**
 
@@ -22,6 +23,7 @@ This will be more major update and it will include at least following new featur
 
 * Results in Table and create that table in latex format
 * Support for saving results in a cross validation setting
+* Auto-update check at the background and show new results in popup window
 
 **Forth Milestone: v2**
 
