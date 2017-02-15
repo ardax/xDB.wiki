@@ -16,6 +16,7 @@ This will include major features that people like to see in the xDB platform. He
 * Reset user password from admin panel
 * Show result graph of multiple runs together for better comparison
 * When focused on a parameter in results listing, show the best score with that in a tooltip
+* Edit parameters of saved run
 
 **Third Milestone: v1.9**
 
