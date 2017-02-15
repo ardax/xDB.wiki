@@ -18,6 +18,7 @@ This will include major features that people like to see in the xDB platform. He
 * When focused on a parameter in results listing, show the best score with that in a tooltip
 * Edit parameters of saved run
 * Pause/Resume TaskQueue
+* Save custom metrics
 
 **Third Milestone: v1.9**
 
