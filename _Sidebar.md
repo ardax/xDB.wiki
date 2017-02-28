@@ -25,6 +25,6 @@
 
 **[[FAQ|FAQ]]**
 
-**[[Tips&Tricks|Tips&Tricks]]
+**[[Tips&Tricks|Tips&Tricks]]**
 
-**[[All Screenshots|All Screenshots]]
+**[[All Screenshots|All Screenshots]]**
