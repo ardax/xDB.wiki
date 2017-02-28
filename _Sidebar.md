@@ -24,3 +24,7 @@
 **[[What is Next?|What-is-Next?]]**
 
 **[[FAQ|FAQ]]**
+
+**[[Tips&Tricks|Tips&Tricks]]
+
+**[[All Screenshots|All Screenshots]]
