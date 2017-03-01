@@ -1,6 +1,6 @@
 We group the features into four categories. Follow the links to see how to use each feature.
 
-* [[Experiments-related|Experiments-related-features]]
+* Experiments-related
  * [[How to create a new experiment]]
  * [[How to open the settings of an experiment]]
  * [[How to change the name of an experiment]]
@@ -8,7 +8,7 @@ We group the features into four categories. Follow the links to see how to use e
  * [[How to set which score type to see in the results listing]]
  * [[How to let other people insert new results]]
 
-* [[Results-related|Results-related-features]]
+* Results-related
  * [[How to filter listed runs by selected parameters]]
  * [[How to group shared parameters of listed runs and show them together]]
  * [[How to hide selected parameters in the results listing]]
