@@ -1,8 +1,8 @@
-*New User Request Panel*
+#New User Request Panel
 
 ![](https://github.com/ardax/xDB/blob/master/doc/imgs/NewUserRequestPanel.png)
 
-*New User Request Approval Panel for Admin*
+#New User Request Approval Panel for Admin
 
 ![](https://github.com/ardax/xDB/blob/master/doc/imgs/NewUserRequestApproval.png)
 
