@@ -1,0 +1,1 @@
+You can rename an experiment after you created it. In order to do that, open the settings window of that experiment. There will be input field where you can change the existing title of the experiment. Edit it and press "Update" button to save the changes.
