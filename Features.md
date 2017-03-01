@@ -1,7 +1,7 @@
 We group the features into four categories. Follow the links to see how to use each feature.
 
 * [[Experiments-related|Experiments-related-features]]
- * Create a new experiment
+ * [[How to create a new experiment]]
  * Change experiment name
  * Delete whole experiment
  * Set which score type (eg. accuracy) to see in the listing
