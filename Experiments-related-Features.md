@@ -26,3 +26,4 @@ Different experiments can be evaluated based on different metrics. Having said t
 
 **Let other people insert new results by sharing exp. token**
 
+You can allow other people to insert new experiment results by giving them the experiment ID and token of the experiment. Then they can use the [[xDB API|API-Calls]] without even needing to open an account in the xDB environment. You can reach the experiment ID and its token by opening the settings panel of that experiment.
