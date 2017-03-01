@@ -18,7 +18,7 @@ We group the features into four categories. Follow the links to see how to use e
  * [[How to add a baseline]]
  * [[How to share results with another user]]
 
-* [[Account & Admin-related|Account&Admin-related-features]]
+* Account & Admin-related
  * [[How to create new user request]]
  * [[How to change user password]]
  * [[How to accept or reject new user request via admin panel]]
