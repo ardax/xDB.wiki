@@ -2,30 +2,28 @@ We group the features into four categories. Follow the links to see how to use e
 
 * [[Experiments-related|Experiments-related-features]]
  * [[How to create a new experiment]]
- * Change experiment name
- * Delete whole experiment
- * Set which score type (eg. accuracy) to see in the listing
- * Let other people insert new results by sharing exp. token
+ * [[How to change the name of an experiment]]
+ * [[How to delete whole experiment]]
+ * [[How to set which score type to see in the results listing]]
+ * [[How to let other people insert new results]]
 
 * [[Results-related|Results-related-features]]
- * Page-by-page navigation
- * Filter listed runs by selected parameters
- * Group shared parameters of listed runs and show them together
- * Hide selected parameters in the results listing
- * Order results by best score or recency
- * Delete results
-   * taken on certain evaluation file or all
-   * that have score less than given value
- * Add baseline(s) to easily distinguish which runs achieve better than them
- * Share results on eval. file with another user
+ * [[How to filter listed runs by selected parameters]]
+ * [[How to group shared parameters of listed runs and show them together]]
+ * [[How to hide selected parameters in the results listing]]
+ * [[How to order results by best score or recency]]
+ * [[How to delete results taken on certain evaluation file or all]]
+ * [[How to delete results that have score less than given value]]
+ * [[How to add a baseline]]
+ * [[How to share results with another user]]
 
 * [[Account & Admin-related|Account&Admin-related-features]]
- * Create new user request
- * Accept or reject new users via admin panel
- * Change user password
+ * [[How to create new user request]]
+ * [[How to change user password]]
+ * [[How to accept or reject new user request via admin panel]]
 
 * [[Task Queue-related|Task Queue-related-features]]
- * Show Tasks in the Task Queue
- * Create a New Run in the Task Queue
- * Create a New Run Similar to Existing Run
- * Manage Features
+ * [[How to see tasks in the Task Queue]]
+ * [[How to create a new run in the Task Queue]]
+ * [[How to create a new run similar to existing Run]]
+ * [[How to manage features]]
