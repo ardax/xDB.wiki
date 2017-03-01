@@ -23,7 +23,7 @@ We group the features into four categories. Follow the links to see how to use e
  * [[How to change user password]]
  * [[How to accept or reject new user request via admin panel]]
 
-* [[Task Queue-related|Task Queue-related-features]]
+* Task Queue-related
  * [[How to see tasks in the Task Queue]]
  * [[How to create a new run in the Task Queue]]
  * [[How to create a new run similar to existing Run]]
