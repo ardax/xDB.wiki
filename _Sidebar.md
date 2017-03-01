@@ -12,7 +12,7 @@
 * [[Task Queue|Task-Queue]]
 * [[Baselines|Baselines]]
 
-**[[Features & HowTos|Features-&-HowTos]]**
+**[[HowTos|HowTos]]**
 
 **[[API Calls|API-Calls]]**
 
