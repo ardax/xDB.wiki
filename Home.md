@@ -12,12 +12,7 @@
 * [[Task Queue|Task-Queue]]
 * [[Baselines|Baselines]]
 
-**[[Features|Features]]**
-
-* [[Experiments-related|Experiments-related-Features]]
-* [[Results-related|Results-related-Features]]
-* [[Account&Admin-related|Account&Admin-related-Features]]
-* [[Task Queue-related|Task Queue-related-Features]]
+**[[Features & HowTos|Features]]**
 
 **[[API Calls|API-Calls]]**
 
