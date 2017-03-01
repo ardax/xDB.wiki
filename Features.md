@@ -2,6 +2,7 @@ We group the features into four categories. Follow the links to see how to use e
 
 * [[Experiments-related|Experiments-related-features]]
  * [[How to create a new experiment]]
+ * [[How to open the settings of an experiment]]
  * [[How to change the name of an experiment]]
  * [[How to delete whole experiment]]
  * [[How to set which score type to see in the results listing]]
