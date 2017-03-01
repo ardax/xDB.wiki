@@ -1,0 +1,5 @@
+When there are many experiment runs to list, you may need to see only the ones that use particular feature. There are two directly ways of doing that. First under the [[experiment menu|Experiment-menu]], you can select “Fix a Feature” option and then in shown dialog you can select the feature name and its specific value. Note that in xDB, features are mostly (key, value) pairs. 
+
+![](https://github.com/ardax/xDB/blob/master/doc/imgs/FixFeatureDialog.png)
+
+If you like to fix all active features of a run, you can click “fix” link button in the command column of the results listing. This allows you to list all other runs that share the same parameters with that run. However, keep in mind that most of the time the listing only includes the selected run because no other run may share the same parameters.
