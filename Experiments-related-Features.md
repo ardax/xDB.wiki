@@ -6,6 +6,8 @@ Experiment is place where you keep all your runs under. Check [[Experiments|Expe
 
 In order to edit settings of experiment, you need to open the settings window of the experiment. From the toolbar, open the experiment menu by clicking on the toolbar section where the name of the experiment is shown. As you click, drop-down menu becomes visible. From that menu, select "Show Settings" option, which opens up the settings window.
 
+![](https://github.com/ardax/xDB/blob/master/doc/imgs/ExperimentMenu.png)
+
 **Change experiment name**
 
 You can rename an experiment after you created it. In order to do that, open the settings window of that experiment. There will be input field where you can change the existing title of the experiment. Edit it and press "Update" button to save the changes.
