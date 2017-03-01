@@ -1,0 +1,3 @@
+You may need to delete the whole experiment with all its runs, if you don't want to keep it on your computer. To do that, you need to open the experiment menu from the toolbar and then select "Delete This Experiment". Since this is an irreversible operation, it will show a popup window asking whether you are sure about that or not. If you confirm that, then whole experiment will be deleted from the database completely. 
+
+You can also delete all results without deleting the experiment itself. In order to do that, you again open the experiment menu and then select "Delete All Results" option. Again, since this is an irreversible operation, it asks you whether you are sure or not. As you say yes, it will delete all the results.
