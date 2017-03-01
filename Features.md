@@ -14,8 +14,8 @@ We group the features into four categories. Follow the links to see how to use e
  * Hide selected parameters in the results listing
  * Order results by best score or recency
  * Delete results
-  * taken on certain evaluation file or all
-  * that have score less than given value
+  ** taken on certain evaluation file or all
+  ** that have score less than given value
  * Add baseline(s) to easily distinguish which runs achieve better than them
  * Share results on eval. file with another user
 
