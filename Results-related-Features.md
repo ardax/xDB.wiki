@@ -1,5 +1,3 @@
-**Page-by-page navigation**
-
 **Filter listed runs by selected parameters**
 
 When there are many experiment runs to list, you may need to see only the ones that use particular feature. There are two directly ways of doing that. First under the [[experiment menu|Experiment-menu]], you can select “Fix a Feature” option and then in shown dialog you can select the feature name and its specific value. Note that in xDB, features are mostly (key, value) pairs. 
@@ -33,3 +31,6 @@ For each experiment evaluation file, you can add one or more baseline scores. Un
 ![](https://github.com/ardax/xDB/blob/master/doc/imgs/AddNewBaseline.png)
 
 **Share results on eval. file with another user**
+
+Other result-related features include
+ * Page-by-page navigation
