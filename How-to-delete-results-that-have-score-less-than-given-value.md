@@ -1,1 +1,5 @@
-Sometime resulting score of the experiment run might be very low and you may not like to keep them in the database. Such entries create crowded listing and consume space in the database. In order to delete such results quickly, use the menu option under the [[evaluation file menu|evaluation-file-menu]] and then first select the metric such as accuracy and then the threshold score. As you press “Delete” button all experiment runs having lower than given threshold score will be deleted automatically.
+Sometime score of an experiment run might be very low and you may not like to keep them in the database. Such entries make the result listing crowded and consume space in the database. In order to delete such insignificant runs quickly, use the menu option under the [[evaluation file menu|evaluation-file-menu]] from the toolbar as shown in the sample screenshot. Then select "Delete Bad Results of This File" menu option.
+
+![](https://github.com/ardax/xDB/blob/master/doc/imgs/EvaluationFileMenu.png)
+
+This will opens up a new dialog window where you first select the metric such as accuracy and then the threshold score. As you press “Delete” button, it will make you confirm the action since deletion action is irreversible. Pressing "Ok" button will delete all experiment runs having lower than given threshold score automatically.
