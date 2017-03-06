@@ -6,4 +6,4 @@ Selecting "Share Results of This File" will open up a new dialog window where yo
 
 Related:
 
-* [How-to-stop-sharing-results-with-another-user]
+* [How-to-stop-sharing-results-with-another-user](How-to-stop-sharing-results-with-another-user)
