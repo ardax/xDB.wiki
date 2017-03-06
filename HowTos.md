@@ -20,6 +20,8 @@ We group the features into four categories. Follow the links to see how to use e
  * [[How to stop sharing results with another user]]
 
 ##Account & Admin-related
+ * [[How to Install xDB|How-to-Install-xDB]]
+ * [[How to Start Using xDB|How-to-start-using]]
  * [[How to create new user request]]
  * [[How to change user password]]
  * [[How to accept or reject new user request via admin panel]]
