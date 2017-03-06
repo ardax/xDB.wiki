@@ -44,3 +44,7 @@
 
 ![](https://github.com/ardax/xDB/blob/master/doc/imgs/AddNewBaseline.png)
 
+##Sharing Notice Under Results Listing
+
+![](https://github.com/ardax/xDB/blob/master/doc/imgs/SharingNotice.png)
+
