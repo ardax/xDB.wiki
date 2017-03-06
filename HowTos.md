@@ -17,6 +17,7 @@ We group the features into four categories. Follow the links to see how to use e
  * [[How to delete results that have score less than given value]]
  * [[How to add a baseline]]
  * [[How to share results with another user]]
+ * [[How to stop sharing results with another user]]
 
 ##Account & Admin-related
  * [[How to create new user request]]
