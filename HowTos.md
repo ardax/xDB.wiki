@@ -7,6 +7,7 @@ We group the features into four categories. Follow the links to see how to use e
  * [[How to delete whole experiment]]
  * [[How to set which score type to see in the results listing]]
  * [[How to let other people insert new results]]
+ * [[How to manage experiment parameters]]
 
 ##Results-related
  * [[How to filter listed runs by selected parameters]]
@@ -30,4 +31,3 @@ We group the features into four categories. Follow the links to see how to use e
  * [[How to see tasks in the Task Queue]]
  * [[How to create a new run in the Task Queue]]
  * [[How to create a new run similar to existing Run]]
- * [[How to manage experiment parameters]]
