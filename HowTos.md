@@ -30,4 +30,4 @@ We group the features into four categories. Follow the links to see how to use e
  * [[How to see tasks in the Task Queue]]
  * [[How to create a new run in the Task Queue]]
  * [[How to create a new run similar to existing Run]]
- * [[How to manage features]]
+ * [[How to manage experiment parameters]]
