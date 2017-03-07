@@ -1,4 +1,4 @@
-# Hide default parameters to reduce the clutter in the results listing
+## Hide default parameters to reduce the clutter in the results listing
 
 xDB allows you to select certain parameters from the available ones and make them hidden in the results listing. This is useful when there are unnecessary parameters and showing them might not be that important. Another use case is to hide default parameters, while keeping specialized versions of them still visible. 
 
